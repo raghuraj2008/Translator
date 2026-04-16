@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azure Translator</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Azure Translator</h1>
+
+<div class="top-section">
+
+<div class="input-box">
+<label>Azure API Key</label>
+<input type="password" id="key" placeholder="Enter Azure Key">
+</div>
+
+<div class="input-box">
+<label>Region / Location</label>
+<input type="text" id="location" placeholder="Enter Location (example: centralindia)">
+</div>
+
+</div>
+
+<div class="translator-section">
+
+<div class="text-box">
+<label>Text To Translate</label>
+<textarea id="text"></textarea>
+</div>
+
+<div class="language-section">
+<label>Select Language</label>
+<select id="language">
+<option value="hi">Hindi</option>
+<option value="en">English</option>
+<option value="fr">French</option>
+<option value="de">German</option>
+<option value="es">Spanish</option>
+</select>
+</div>
+
+<button onclick="translateText()">Translate</button>
+
+<div class="text-box">
+<label>Translated Text</label>
+<textarea id="result" readonly></textarea>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
